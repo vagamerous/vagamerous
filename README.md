@@ -20,7 +20,7 @@ Currently Learning
 - Control Systems
 - Automation and AI applications
 
-GitHub
+GitHub:\
 github.com/vagamerous
 
 <!--
