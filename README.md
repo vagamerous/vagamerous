@@ -8,7 +8,7 @@ Featured Projects
 - C Verb Conjugator
 
 Technologies
--Python
+- Python
 -C
 -Pandas
 -Computer Vision
