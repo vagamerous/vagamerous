@@ -9,16 +9,16 @@ Featured Projects
 
 Technologies
 - Python
--C
--Pandas
--Computer Vision
--Data Analysis
--JSON
+- C
+- Pandas
+- Computer Vision
+- Data Analysis
+- JSON
 
 Currently Learning
--Machine Learning
--Control Systems
--Automation and AI applications
+- Machine Learning
+- Control Systems
+- Automation and AI applications
 
 GitHub
 github.com/vagamerous
